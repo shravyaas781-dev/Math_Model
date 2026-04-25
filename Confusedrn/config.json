@@ -1,0 +1,7 @@
+{
+    "latent_dim": 69,
+    "seq_len": 40,
+    "pred_horizon": 10,
+    "hidden_size": 128,
+    "num_layers": 2
+}
